@@ -60,7 +60,10 @@
       "Bash(/opt/homebrew/share/google-cloud-sdk/bin/gcloud secrets versions access latest --secret=ANTHROPIC_API_KEY --project=ai-chat-483614)",
       "Bash(gh run list:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(gh repo create:*)",
+      "Bash(gh run view:*)",
+      "Bash(git push)"
     ]
   }
 }
