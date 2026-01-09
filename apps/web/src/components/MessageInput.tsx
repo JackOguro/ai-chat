@@ -39,10 +39,7 @@ export function MessageInput({ onSend, isLoading }: MessageInputProps) {
   );
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="border-t border-[var(--border)] p-4"
-    >
+    <form onSubmit={handleSubmit} className="border-t border-[var(--border)] p-4">
       <div className="flex gap-3 items-end">
         <div className="flex-1 relative">
           <textarea

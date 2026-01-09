@@ -84,10 +84,7 @@ chatRoutes.post("/", async (c) => {
         });
 
         for await (const event of response) {
-          if (
-            event.type === "content_block_delta" &&
-            event.delta.type === "text_delta"
-          ) {
+          if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
             const chunk = event.delta.text;
             fullResponse += chunk;
             await stream.writeSSE({
@@ -122,8 +119,7 @@ chatRoutes.post("/", async (c) => {
       } else if (error instanceof Anthropic.AuthenticationError) {
         errorMessage = "APIキーが無効です。正しいAPIキーを設定してください。";
       } else if (error instanceof Anthropic.RateLimitError) {
-        errorMessage =
-          "リクエスト制限に達しました。しばらく待ってから再試行してください。";
+        errorMessage = "リクエスト制限に達しました。しばらく待ってから再試行してください。";
       }
 
       await stream.writeSSE({

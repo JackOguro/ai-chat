@@ -64,26 +64,27 @@ pnpm dev
 ```
 
 アプリケーションにアクセス：
+
 - フロントエンド: http://localhost:3000
 - バックエンドAPI: http://localhost:3001
 - ヘルスチェック: http://localhost:3001/health
 
 ## スクリプト一覧
 
-| コマンド | 説明 |
-|---------|------|
-| `pnpm dev` | フロントエンドとバックエンドを同時に開発モードで起動 |
-| `pnpm dev:web` | フロントエンドのみ起動 |
-| `pnpm dev:api` | バックエンドのみ起動 |
-| `pnpm build` | 全プロジェクトをビルド |
-| `pnpm start` | 本番モードで起動 |
-| `pnpm db:up` | MongoDBコンテナを起動 |
-| `pnpm db:down` | MongoDBコンテナを停止 |
-| `pnpm db:logs` | MongoDBのログを表示 |
-| `pnpm db:generate` | Prisma Clientを生成 |
-| `pnpm db:push` | スキーマをDBに反映 |
-| `pnpm lint` | ESLintを実行 |
-| `pnpm format` | Prettierでフォーマット |
+| コマンド           | 説明                                                 |
+| ------------------ | ---------------------------------------------------- |
+| `pnpm dev`         | フロントエンドとバックエンドを同時に開発モードで起動 |
+| `pnpm dev:web`     | フロントエンドのみ起動                               |
+| `pnpm dev:api`     | バックエンドのみ起動                                 |
+| `pnpm build`       | 全プロジェクトをビルド                               |
+| `pnpm start`       | 本番モードで起動                                     |
+| `pnpm db:up`       | MongoDBコンテナを起動                                |
+| `pnpm db:down`     | MongoDBコンテナを停止                                |
+| `pnpm db:logs`     | MongoDBのログを表示                                  |
+| `pnpm db:generate` | Prisma Clientを生成                                  |
+| `pnpm db:push`     | スキーマをDBに反映                                   |
+| `pnpm lint`        | ESLintを実行                                         |
+| `pnpm format`      | Prettierでフォーマット                               |
 
 ## プロジェクト構成
 
@@ -110,21 +111,23 @@ ai-chat/
 
 ## API エンドポイント
 
-| メソッド | パス | 説明 |
-|---------|------|------|
-| GET | `/health` | ヘルスチェック |
-| POST | `/api/sessions` | 新規セッション作成 |
-| GET | `/api/sessions/:id` | セッション取得 |
-| POST | `/api/chat` | メッセージ送信（SSEストリーミング） |
+| メソッド | パス                | 説明                                |
+| -------- | ------------------- | ----------------------------------- |
+| GET      | `/health`           | ヘルスチェック                      |
+| POST     | `/api/sessions`     | 新規セッション作成                  |
+| GET      | `/api/sessions/:id` | セッション取得                      |
+| POST     | `/api/chat`         | メッセージ送信（SSEストリーミング） |
 
 ## 動作確認
 
 1. MongoDBが起動していることを確認：
+
    ```bash
    pnpm db:logs
    ```
 
 2. 開発サーバーを起動：
+
    ```bash
    pnpm dev
    ```

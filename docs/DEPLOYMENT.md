@@ -19,6 +19,7 @@
 5. 接続文字列を取得
 
 接続文字列の形式:
+
 ```
 mongodb+srv://<username>:<password>@<cluster>.mongodb.net/ai-chat?retryWrites=true&w=majority
 ```
@@ -40,6 +41,7 @@ export GITHUB_REPO="your-org/ai-chat"
 ```
 
 このスクリプトは以下を実行します:
+
 - 必要なAPIの有効化
 - Artifact Registry リポジトリの作成
 - Secret Manager でシークレットの作成
@@ -50,10 +52,10 @@ export GITHUB_REPO="your-org/ai-chat"
 
 リポジトリの Settings > Secrets and variables > Actions で以下を設定:
 
-| Secret Name | 説明 |
-|-------------|------|
-| `GCP_PROJECT_ID` | GCPプロジェクトID |
-| `WIF_PROVIDER` | Workload Identity Provider |
+| Secret Name           | 説明                       |
+| --------------------- | -------------------------- |
+| `GCP_PROJECT_ID`      | GCPプロジェクトID          |
+| `WIF_PROVIDER`        | Workload Identity Provider |
 | `WIF_SERVICE_ACCOUNT` | サービスアカウントのメール |
 
 ## 4. デプロイ方法
@@ -145,6 +147,7 @@ DNSレコードを設定後、SSL証明書が自動的にプロビジョニン�
 ### メモリ設定
 
 現在 512Mi を設定していますが、実際の使用量に応じて調整してください:
+
 - 256Mi: 軽量な処理向け
 - 512Mi: 標準的な使用
 - 1Gi: 大きなリクエスト処理

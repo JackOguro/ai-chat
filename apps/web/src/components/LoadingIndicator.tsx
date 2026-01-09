@@ -16,11 +16,7 @@ export function LoadingIndicator({ size = "md" }: LoadingIndicatorProps) {
       <div
         className={`${sizeClasses[size]} animate-spin rounded-full border-2 border-[var(--muted)] border-t-[var(--primary)]`}
       />
-      {size !== "sm" && (
-        <span className="text-sm text-[var(--muted-foreground)]">
-          Loading...
-        </span>
-      )}
+      {size !== "sm" && <span className="text-sm text-[var(--muted-foreground)]">Loading...</span>}
     </div>
   );
 }

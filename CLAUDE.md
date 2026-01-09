@@ -7,31 +7,37 @@
 ## 技術スタック
 
 ### フロントエンド
+
 - **フレームワーク**: Next.js (App Router)
 - **スタイリング**: 未定（Tailwind CSS推奨）
 
 ### バックエンド
+
 - **APIフレームワーク**: Hono
 - **ORM**: Prisma.js
 - **AIエージェント**: Mastra
 - **AIモデル**: Claude (Anthropic)
 
 ### データベース
+
 - **MongoDB**: 会話履歴の保存
 
 ### インフラ
+
 - **デプロイ先**: Google Cloud Run
 - **想定同時接続数**: 5〜10人程度
 
 ## 機能要件
 
 ### 必須機能
+
 - [x] AIとのリアルタイム対話
 - [x] ストリーミングレスポンス（文字が順次表示）
 - [x] 会話履歴のセッション中保存（MongoDB）
 - [x] レスポンシブデザイン（スマートフォン対応）
 
 ### 対象外機能
+
 - [ ] ユーザー認証
 - [ ] 多言語対応
 - [ ] 画像認識
@@ -81,11 +87,13 @@ ai-chat/
 ## 開発ガイドライン
 
 ### コーディング規約
+
 - TypeScriptを使用
 - ESLint + Prettierでコード品質を担保
 - コンポーネントは関数コンポーネントで実装
 
 ### API設計
+
 - RESTful API または tRPC
 - ストリーミングにはServer-Sent Events (SSE) を使用
 
@@ -102,7 +110,7 @@ interface ChatSession {
 
 // メッセージ
 interface Message {
-  role: 'user' | 'assistant';
+  role: "user" | "assistant";
   content: string;
   createdAt: Date;
 }
@@ -124,6 +132,7 @@ NODE_ENV=development
 ## デプロイ
 
 ### Cloud Run設定
+
 - リージョン: asia-northeast1（東京）推奨
 - メモリ: 512MB〜1GB
 - 最小インスタンス: 0（コスト削減）

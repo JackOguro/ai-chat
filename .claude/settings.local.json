@@ -63,7 +63,8 @@
       "Bash(git commit:*)",
       "Bash(gh repo create:*)",
       "Bash(gh run view:*)",
-      "Bash(git push)"
+      "Bash(git push)",
+      "Bash(pnpm format:*)"
     ]
   }
 }
