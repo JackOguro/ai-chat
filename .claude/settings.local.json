@@ -64,7 +64,8 @@
       "Bash(gh repo create:*)",
       "Bash(gh run view:*)",
       "Bash(git push)",
-      "Bash(pnpm format:*)"
+      "Bash(pnpm format:*)",
+      "Bash(gh issue create --title \"マルチモーダル対応：チャットに画像を添付できるようにする\" --body \"$\\(cat <<''EOF''\n## 概要\nチャットに画像を添付してAIと会話できる機能を追加する。\n\n## 背景\n現在はテキストのみの対話だが、画像を含めた会話ができるとより便利になる。\nClaude APIはマルチモーダル（画像入力）に対応している。\n\n## 実装内容\n\n### フロントエンド \\(Next.js\\)\n- [ ] 画像アップロードボタンの追加\n- [ ] 画像プレビュー表示\n- [ ] ドラッグ&ドロップ対応\n- [ ] 対応フォーマット: JPEG, PNG, GIF, WebP\n- [ ] ファイルサイズ制限の実装\n\n### バックエンド \\(Hono API\\)\n- [ ] 画像データの受け取り（Base64 or マルチパート）\n- [ ] Claude APIへのマルチモーダルリクエスト対応\n- [ ] 画像のバリデーション\n\n### Claude API\n- [ ] `messages` APIの `image` content type を使用\n- [ ] Base64エンコードされた画像データの送信\n\n## 参考\n- [Claude Vision Documentation]\\(https://docs.anthropic.com/claude/docs/vision\\)\n\n## 優先度\nMedium\n\n## ラベル\nenhancement, feature\nEOF\n\\)\")"
     ]
   }
 }
